@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Playlist Pace for YouTube",
+  "version": "1.2.0",
+  "action": {"default_popup": "popup.html", "default_title": "Playlist Pace"},
+  "description": "See playlist video counts and viewing times at five playback speeds on YouTube.",
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*"],
+    "js": ["pace.js"]
+  }],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "playlist-pace@ajay.local",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}
